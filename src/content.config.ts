@@ -13,6 +13,8 @@ export const collections = {
 			tags: z.array(z.string()),
 			img: z.string(),
 			img_alt: z.string().optional(),
+			img_1: z.string().optional(),
+			img_1_alt: z.string().optional(),
 		}),
 	}),
 };
