@@ -26,6 +26,7 @@
 	--link-color: var(--accent-regular);
 
 	--tagline-color: #000000;
+	--description-color: #000000;
 
 	/* Gradients */
 	--gradient-stop-1: var(--accent-light);
@@ -104,6 +105,7 @@
 	--link-color: var(--accent-dark);
 
 	--tagline-color: #ffffff;
+	--description-color: #ffffff;
 
 	--gradient-stop-1: #11c620;
 	--gradient-subtle: linear-gradient(150deg, var(--gray-900) 19%, var(--gray-999) 81%);
