@@ -40,5 +40,6 @@ export const iconPaths = {
 	compass: `<circle cx="128" cy="128" r="96" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><polygon fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" points="172 84 146.7 146.7 84 172 109.3 109.3 172 84"/>`,
 	'flag-banner': `<path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" d="M40 216V48h184l-48 60 48 60H40"/>`,
 	'facebook-logo': `<circle cx="128" cy="128" r="96" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" d="M168 88h-16a24 24 0 0 0-24 24v112"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" d="M96 144h64"/>`,
-	
+	resume: `<path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" d="M72 40h96l48 48v128c0 4.4-3.6 8-8 8H72c-4.4 0-8-3.6-8-8V48c0-4.4 3.6-8 8-8zm96 0v48h48"/><rect x="88" y="72" width="32" height="40" rx="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" d="M140 96h44M88 144h96M88 176h96M88 208h56"/>`
+
 };
